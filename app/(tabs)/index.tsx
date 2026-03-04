@@ -430,4 +430,4 @@ const styles = StyleSheet.create({
     color: "#FFF3E0",
     fontSize: 13,
   },
-});
+});   
