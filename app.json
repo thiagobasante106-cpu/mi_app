@@ -1,5 +1,6 @@
 {
   "expo": {
+<<<<<<< HEAD
     "name": "taller2",
     "slug": "taller2",
     "version": "1.0.0",
@@ -8,24 +9,49 @@
     "scheme": "taller2",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+=======
+    "name": "miapp",
+    "slug": "miapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "miapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+>>>>>>> fa6b804a518d072b21f624451f2af7bceedced5c
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
+<<<<<<< HEAD
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
+=======
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+>>>>>>> fa6b804a518d072b21f624451f2af7bceedced5c
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
     "web": {
+<<<<<<< HEAD
+=======
+      "bundler": "metro",
+>>>>>>> fa6b804a518d072b21f624451f2af7bceedced5c
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
+<<<<<<< HEAD
       "expo-router",
       [
         "expo-splash-screen",
@@ -43,6 +69,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+=======
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+>>>>>>> fa6b804a518d072b21f624451f2af7bceedced5c
     }
   }
 }
